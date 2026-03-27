@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Selection - OfficeHub</title>
+    <link rel="stylesheet" href="service.css">
+</head>
+<body>
+
+    <header class="top-nav">
+    <a href="details.html" class="logo-link">
+        <div class="logo-circle-small">🏠</div>
+    </a>
+
+    <a href="dashboard.html" class="profile-link">
+        <div class="user-profile">👤</div>
+    </a>
+</header>
+
+    <section class="filter-bar">
+        <div class="filter-group">
+            <label>CATEGORY:</label>
+            <div class="custom-select">
+                <select>
+                    <option>PRIVATE OFFICES</option>
+                    <option>CO-WORKING DESK</option>
+                    <option>MEETING ROOM</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <label>Duration:</label>
+            <div class="custom-select">
+                <select>
+                    <option>WEEKLY</option>
+                    <option>DAILY</option>
+                    <option>MONTHLY</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <label>PRICE:</label>
+            <div class="custom-select">
+                <select>
+                    <option>100$ - 500$</option>
+                    <option>500$ - 1000$</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <label>CAPACITY:</label>
+            <div class="custom-select">
+                <select>
+                    <option>1 - 5</option>
+                    <option>6 - 10</option>
+                    <option>10+</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <main class="services-container">
+        <div class="service-card" onclick="openModal()" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('office1.jpg');">
+            <div class="card-content">
+                <h2>Quiet Corner</h2>
+                <p>Duration: weekly</p>
+                <p>Price: 100$</p>
+                <p>Capacity: 2</p>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="openModal()" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('office2.jpg');">
+            <div class="card-content">
+                <h2>Dedication desk</h2>
+                <p>Duration: weekly</p>
+                <p>Price: 300$</p>
+                <p>Capacity: 5</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="scroll-arrow">∨</div>
+<div id="bookingModal" class="modal-overlay">
+    <div class="modal-content">
+        <div class="modal-header">
+            <div class="confirm-badge">
+                <div class="badge-icon">📋</div>
+                <h2>CONFIRM</h2>
+            </div>
+        </div>
+
+        <div class="modal-body">
+            <div class="selection-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('office1.jpg');">
+                <div class="preview-text">
+                    <h3>Quiet Corner</h3>
+                    <p>Duration: weekly</p>
+                    <p>Price: 100$</p>
+                    <p>Capacity: 2</p>
+                </div>
+            </div>
+
+            <form class="booking-form">
+                <div class="form-input-group">
+                    <label>Name of customer</label>
+                    <input type="text" placeholder="name">
+                </div>
+                <div class="form-input-group">
+                    <label>Contact</label>
+                    <input type="text" placeholder="Phone no / gmail">
+                </div>
+                <div class="form-input-group">
+                    <label>company</label>
+                    <input type="text" placeholder="optional...">
+                </div>
+            </form>
+        </div>
+
+        <div class="modal-footer">
+            <button class="btn-cancel" onclick="closeModal()">CANCEL</button>
+            <button class="btn-calendar">CALLENDAR</button>
+        </div>
+    </div>
+</div>
+<script src="service.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <header class="top-nav">
+    <a href="details.html" class="logo-link">
+        <div class="logo-circle-small">🏠</div>
+    </a>
+
+    <a href="dashboard.html" class="profile-link">
+        <div class="user-profile">👤</div>
+    </a>
+</header>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+    <div class="profile-pic-container">
+        <div class="avatar">👤</div>
+        <button class="edit-icon">✎</button>
+    </div>
+    <h3>User Name</h3>
+    
+    <nav class="side-menu">
+        <a href="dashboard.html" class="active">Profile</a>
+        <a href="service.html">Booking</a>
+        <a href="details.html">About Us</a>
+        <a href="officehub.html">Log out</a>
+    </nav>
+</aside>
+
+        <main class="main-content">
+            <div class="glass-panel">
+                <div class="glass-header">
+                    <div class="user-info-text">
+                        <h2>USER-NAME ✎</h2>
+                        <p><span class="required">*</span>TempEmail1@gmail.com - User ✎</p>
+                    </div>
+                    <button class="save-btn" id="saveBtn">Save Changes</button>
+                </div>
+
+                <form class="profile-form">
+    <div class="form-row">
+        <div class="form-group">
+            <label>First Name</label>
+            <input type="text" id="firstName" placeholder="First-Name">
+        </div>
+        <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" id="lastName" placeholder="Last-Name">
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Birthdate</label>
+        <div class="input-with-icon">
+            <input type="date" id="birthDate">
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="userEmail" placeholder="example@gmail.com">
+    </div>
+
+    <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="userPass" placeholder="****************">
+    </div>
+</form>
+
+
+            </div>
+        </main>
+    </div>
+<script src="dashboard.js"></script>
+</body>
+</html>

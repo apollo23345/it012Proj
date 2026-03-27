@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Method</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+    <header class="top-nav">
+    <a href="details.html" class="logo-link">
+        <div class="logo-circle-small">🏠</div>
+    </a>
+
+    <a href="dashboard.html" class="profile-link">
+        <div class="user-profile">👤</div>
+    </a>
+</header>
+
+    <main class="container">
+        <section class="summary-card">
+            <h2>PAYMENT SUMMARY</h2>
+            <ul class="details">
+                <li><strong>ROOM BOOKED:</strong> <span id="room">Grand Deluxe</span></li>
+                <li><strong>NUMBER OF PEOPLE:</strong> <span id="people">2 Adults</span></li>
+                <li><strong>SCHEDULE:</strong> <span id="date">May 12-16, 2026</span></li>
+                <li><strong>PRICE:</strong> <span id="price">$850.00</span></li>
+            </ul>
+            <div class="total-section">
+                <p>TOTAL TO PAY:</p>
+                <h3 id="total-amount">$850.00</h3>
+            </div>
+        </section>
+
+        <section class="options-container">
+            <button class="pay-option" onclick="showReceipt('PAYMENT OPTION 1')">
+                <div class="opt-icon">&#11041;</div>
+                <div class="opt-text">PAYMENT OPTION 1</div>
+            </button>
+            <button class="pay-option" onclick="showReceipt('PAYMENT OPTION 2')">
+                <div class="opt-icon">&#11041;</div>
+                <div class="opt-text">PAYMENT OPTION 2</div>
+            </button>
+            <button class="pay-option" onclick="showReceipt('PAYMENT OPTION 3')">
+                <div class="opt-icon">&#11041;</div>
+                <div class="opt-text">PAYMENT OPTION 3</div>
+            </button>
+            <button class="pay-confirm" id="payButton">
+                <div class="opt-icon">&#11041;</div>
+                <div class="opt-text">CONFIRM AND PAY</div>
+            </button>
+            <p class="security-note">🔒 Secured with SSL</p>
+        </section>
+    </main>
+
+    <footer class="footer-links">
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Cancel Payment</a>
+    </footer>
+<div id="receiptModal" class="modal-overlay">
+    <div class="modal-content receipt-box">
+        <div class="modal-header">
+            <div class="confirm-badge">
+                <div class="badge-icon">📋</div>
+                <h2>CONFIRM</h2>
+            </div>
+        </div>
+        
+        <div class="receipt-body">
+            <h3>PAYMENT SUMMARY</h3>
+            <div class="receipt-details">
+                <p><strong>ROOM BOOKED:</strong> <span id="res-room">---</span></p>
+                <p><strong>NUMBER OF PEOPLE:</strong> <span id="res-name">---</span></p>
+                <p><strong>SCHEDULE:</strong> <span id="res-date">---</span></p>
+                <p><strong>PAYMENT METHOD:</strong> <span id="res-method">---</span></p>
+                <hr>
+                <p class="total-line"><strong>PRICE:</strong> <span id="res-price">$850.00</span></p>
+            </div>
+        </div>
+
+        <div class="modal-footer">
+            <button class="btn-cancel" onclick="closeReceipt()">CANCEL</button>
+            <button class="btn-confirm" onclick="finalSubmit()">CONFIRM</button>
+        </div>
+    </div>
+</div>
+    <script src="payment.js"></script>
+</body>
+</html>

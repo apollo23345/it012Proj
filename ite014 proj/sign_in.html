@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OfficeHub — Sign In</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="sign_in.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-md">
+    <a class="navbar-brand " href="officehub.html"><img src="Images/officehublogo.png" alt="officehub"></a>
+    <a class="navbar-brand ml-auto" href="#"><img src="Images/userprofile.png" alt="userprofile" id="userprofile"></a>
+    <div class="modal fade" id="reservationModal" tabindex="-1" role="dialog" aria-labelledby="reservationModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <div class="justify-content-right" id="main-navigation">
+              <ul class="navbar-nav">
+
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main>
+    <div class="card">
+
+      <!-- HEADER -->
+      <div class="card-header">
+        <h1>Log In</h1>
+        <p>Welcome back — your workspace awaits.</p>
+      </div>
+
+      <!-- EMAIL -->
+      <div class="field">
+        <span class="field-icon">
+          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <path d="M2 7l10 7 10-7" />
+          </svg>
+        </span>
+        <input type="email" id="email" placeholder="Email" autocomplete="email" />
+      </div>
+
+      <!-- PASSWORD -->
+      <div class="field">
+        <span class="field-icon">
+          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="5" y="11" width="14" height="10" rx="2" />
+            <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+          </svg>
+        </span>
+        <input type="password" id="password" placeholder="Password" autocomplete="current-password" />
+        <button class="toggle-pw" onclick="togglePw()" aria-label="Show/hide password">
+          <svg id="eye-icon" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+            viewBox="0 0 24 24">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- EXTRAS -->
+      <div class="extras">
+        <label class="remember">
+          <input type="checkbox" /> Remember me
+        </label>
+        <a href="#" class="forgot">Forgot password?</a>
+      </div>
+
+      <!-- CTA -->
+      <button class="btn-login" onclick="location.href='dashboard.html'">ENTER</button>
+
+      <!-- DIVIDER -->
+      <div class="divider"><span>Or log in with</span></div>
+
+      <!-- SOCIAL -->
+      <div class="social-row">
+        <a href="#" class="social-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#7AAACE">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+          </svg>
+          Facebook
+        </a>
+        <a href="#" class="social-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 8v4l3 3" />
+          </svg>
+          Google
+        </a>
+      </div>
+
+      <!-- FOOTER -->
+      <p class="card-footer">
+        Don't have an account? <a href="#">Sign up</a>
+      </p>
+      <!-- use anchor for navigation instead of button href -->
+      <button type="button" class="btn btn-danger" style="width:20%;margin-left:28%;"
+        onclick="location.href='officehub.html'">
+        Cancel
+      </button>
+    </div>
+  </main>
+
+  <script>
+    function togglePw() {
+      const pw = document.getElementById('password');
+      const icon = document.getElementById('eye-icon');
+      const show = pw.type === 'password';
+      pw.type = show ? 'text' : 'password';
+      icon.innerHTML = show
+        ? `<path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+           <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+           <line x1="1" y1="1" x2="23" y2="23"/>`
+        : `<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+           <circle cx="12" cy="12" r="3"/>`;
+    }
+  </script>
+
+</body>
+
+</html>

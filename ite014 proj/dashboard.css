@@ -1,0 +1,231 @@
+/* General Setup */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Header */
+.top-nav {
+    display: flex !important;           /* Force flexbox */
+    justify-content: space-between;     /* Push logo left, profile right */
+    align-items: center;                /* Center them vertically */
+    width: 100%;                        /* Stretch across screen */
+    height: 70px;
+    background-color: #435e7a;
+    padding: 0 40px;                    /* Add some breathing room on sides */
+    box-sizing: border-box;             /* Prevents padding from breaking width */
+    position: relative;
+    z-index: 10;
+}
+
+.logo-circle {
+    background: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Layout */
+.dashboard-wrapper {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #d1d5db;
+    border-right: 2px solid #1a2e44;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.profile-pic-container {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border: 3px solid #435e7a;
+    border-radius: 50%;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e5e7eb;
+}
+
+.edit-icon {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.side-menu {
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.side-menu a {
+    display: block;
+    padding: 20px 40px;
+    text-decoration: none;
+    color: #1a2e44;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    transition: background 0.3s;
+}
+
+/* Hover effect and Active state */
+.side-menu a:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.side-menu a.active {
+    background-color: #c0c4cc; /* Matches the grey highlight in your screenshot */
+    border-left: 5px solid #435e7a; /* Adds a nice indicator of where you are */
+}
+
+.required { color: red; }
+
+/* Main Content with Background */
+.main-content {
+    flex: 1;
+    background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200'); /* Replace with your office img */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Glassmorphism Effect */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.4); /* White with transparency */
+    backdrop-filter: blur(10px); /* This makes it look like glass */
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    width: 90%;
+    max-width: 800px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.glass-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.save-btn {
+    background-color: #8da9c4;
+    color: white;
+    border: 2px solid #5a7b9a;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Form Styles */
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    border: 1px solid #333;
+    background-color: #d1d1d1;
+    box-sizing: border-box;
+}
+
+.input-with-icon {
+    position: relative;
+}
+
+.input-with-icon .icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+input[type="date"] {
+    position: relative;
+    padding: 10px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* This styles the little calendar icon inside the input */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    background: transparent;
+    bottom: 0;
+    color: transparent;
+    cursor: pointer;
+    height: auto;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: auto;
+}
+/* Remove default link styling */
+.logo-link, .profile-link {
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Hover effect: makes the icon slightly larger and dim it a bit */
+.logo-link:hover, .profile-link:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+/* Ensure the circular divs still look right inside the links */
+.logo-circle-small, .user-profile {
+    background: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1a2e44; /* Icon color */
+    border: 1px solid #1a2e44;
+}

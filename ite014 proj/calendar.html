@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calendar - OfficeHub</title>
+    <link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+    <header class="top-nav">
+    <a href="details.html" class="logo-link">
+        <div class="logo-circle-small">🏠</div>
+    </a>
+     <h1 id="monthDisplay">FEBRUARY</h1>
+    <a href="dashboard.html" class="profile-link">
+        <div class="user-profile">👤</div>
+    </a>
+</header>
+    
+
+    <main class="calendar-container">
+        <div class="calendar-controls">
+            <button onclick="changeMonth(-1)">❮ Prev</button>
+            <button onclick="changeMonth(1)">Next ❯</button>
+        </div>
+        
+        <div class="calendar-board">
+            <div class="day-name">SUN</div><div class="day-name">MON</div>
+            <div class="day-name">TUE</div><div class="day-name">WED</div>
+            <div class="day-name">THU</div><div class="day-name">FRI</div>
+            <div class="day-name">SAT</div>
+            
+            <div id="calendarDays" class="days-grid"></div>
+        </div>
+    </main>
+
+    <script src="calendar.js"></script>
+</body>
+</html>

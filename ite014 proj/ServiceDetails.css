@@ -1,0 +1,143 @@
+.body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(156, 156, 156);
+}
+
+.nav-pills .nav-link {
+    border-radius: 0;
+    color: #355872;
+    font-weight: bold;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #355872;
+    color: white;
+}
+
+.content-background {
+    background-image: url("Images/Co-workingSpace.jpeg");
+    padding: 20px;
+    padding-bottom: 60px;
+    border: 3px solid #8d8d8d;
+    margin-top: 5px;    
+}
+
+.tab-pane-header {
+    margin-bottom: 15px;
+    background-color: #355872;
+    color: white;
+    padding: 10px;
+}
+
+.tab-content {
+    border-left: none;
+    padding: 20px;
+    background-color: rgb(218, 218, 218, 0.85);
+    margin-top: 5px;
+    border: 3px solid #8d8d8d;
+}
+
+.service-details-nav {
+    background-color: rgb(218, 218, 218, 0.85);
+    padding: 20px;
+    border: 3px solid #8d8d8d;
+    height: 100%;
+    margin-top: 5px;
+}
+
+.container.mt-5 {
+    margin-top: 3rem !important;
+}
+
+.navbar {
+    background: #355872;
+    background-size: cover;
+}
+
+.nav-link,
+
+.navbar-brand {
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+}
+
+#userprofile {
+    display: flex;
+    width: auto;
+    height: 90px;
+    overflow: justify;
+}
+
+.nav-link {
+    margin-right: 2.5em !important;
+    font-size: 1.8rem;
+    color: #000000;
+
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* semi-transparent overlay to dim images further */
+    z-index: 5;
+    /* above images but below text */
+    opacity: 70%;
+}
+
+
+.map-area iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+
+.page-footer {
+    background: #355872;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    min-height: 100%;
+    min-width: 100%;
+    left: 0;
+    top: 0;
+    background: #355872;
+}
+
+@media (max-width: 575.98px) {
+
+    .description {
+        left: 0;
+        padding: 0 15px;
+        position: absolute;
+        top: 10%;
+        transform: none;
+        text-align: center;
+    }
+
+    .description h1 {
+        font-size: 2em;
+    }
+
+    .description p {
+
+        font-size: 1.2rem;
+    }
+
+    .features {
+        margin: 0;
+    }
+
+}
